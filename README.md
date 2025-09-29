@@ -224,16 +224,3 @@ This project is licensed under the ISC License. See the [LICENSE](LICENSE) file 
 
 ---
 
-## 📞 Support
-
-For support and questions:
-- Create an [issue](https://github.com/your-username/e-commerce-backend/issues)
-- Email: your-email@example.com
-
----
-
-<div align="center">
-
-**⭐ Don't forget to star this repository if you find it helpful!**
-
-</div>
